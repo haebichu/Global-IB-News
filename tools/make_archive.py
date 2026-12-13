@@ -21,7 +21,11 @@ for p in sorted(glob.glob("archive/????-??-??.html"), reverse=True):
     n72 = len(re.findall(r'<article[^>]*x72', txt))
     dt = datetime.date.fromisoformat(d)
     label = f"{dt.year}.{dt.month:02d}.{dt.day:02d} ({WD[dt.weekday()]})"
-    rows.append(f'<li><a href="{d}.html">{label}</a><span>24h {n24}건 · 72h {n72}건</span></li>')
+    if 'id="b24"' in txt:
+        cnt = f"24h {n24}건 · 72h {n72}건"
+    else:
+        cnt = f"직전 3일 {n24 + n72}건"
+    rows.append(f'<li><a href="{d}.html">{label}</a><span>{cnt}</span></li>')
 
 page = f"""<!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
