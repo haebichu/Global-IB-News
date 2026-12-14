@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BRIEFCAST — 글로벌 IB금융 뉴스 2026.12.14</title>
+<title>BRIEFCAST — 글로벌 IB금융 뉴스 2026.12.15</title>
 <style>
 :root{--bg:#f6f7f9;--card:#fff;--ink:#1a2230;--mute:#667085;--line:#e3e7ee;--accent:#0b6e5c;--chip:#e6f3f0;--warn:#b54708;--warnbg:#fff4e5}
 @media (prefers-color-scheme:dark){:root{--bg:#10151c;--card:#171e28;--ink:#e8edf4;--mute:#93a0b3;--line:#273142;--accent:#4fd1b5;--chip:#18322d;--warn:#f5b365;--warnbg:#33281a}}
@@ -32,26 +32,37 @@ article p{margin:0 0 6px;font-size:14.5px}
 .ib{font-size:13.5px;color:var(--accent);margin:0 0 6px}
 article .m{font-size:12.5px;color:var(--mute)}
 .badge{display:inline-block;font-size:11px;padding:1px 7px;border-radius:99px;margin-right:6px;background:var(--chip);color:var(--accent)}
-.chk .badge{background:var(--warnbg);color:var(--warn)}
+.x72 .badge{background:var(--warnbg);color:var(--warn)}
 .empty{color:var(--mute);font-size:14px;padding:10px 2px}
+body.only24 .x72{display:none}
 footer{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mute)}
 a{color:var(--accent)}
 </style>
 </head>
-<body>
+<body class="only24">
 <div class="wrap">
 <header>
   <h1>BRIEFCAST</h1>
   <h2>글로벌 IB금융 뉴스</h2>
-  <p>2026.12.14 (월) · 월요일 특별판: 직전 3일(금 12.11 ~ 월 12.14 아침, KST) 게재 기사</p>
+  <p>2026.12.15 (화) · 게재 기준 12.14 06:00 ~ 12.15 06:00 KST</p>
   <div class="chips"><a href="#air">항공기</a><a href="#ship">선박</a><a href="#ccf">CCF</a><a href="#acq">인수금융</a><a href="#infra">글로벌 인프라금융</a><a href="#re">글로벌 부동산금융</a><a href="/Global-IB-News/archive/">지난 브리핑</a></div>
 </header>
 
-<div class="note"><b>읽기 전에</b>월요일 브리핑은 직전 3일(금~일) 기사를 한 구간으로 모았고 24시간/72시간 구분은 없음. "3일" 표시는 원문 게재일을 직접 확인한 기사이고, 주황색 "원문 일자 확인 필요" 표시는 게재일을 원문에서 확인하지 못했거나 2차 매체 보도임. 요약은 공개 검색 기준이며 "IB 시사점"은 참고용 해석이므로 인용 전 원문 확인이 필요함.</div>
+<div class="toggle" role="group" aria-label="기간 선택">
+  <button id="b24" aria-pressed="true" type="button">24시간만</button>
+  <button id="b72" aria-pressed="false" type="button">+ 직전 72시간 보기</button>
+</div>
+
+<div class="toggle" role="group" aria-label="기간 선택">
+  <button id="b24" aria-pressed="true" type="button">24시간만</button>
+  <button id="b72" aria-pressed="false" type="button">+ 직전 72시간 보기</button>
+</div>
+
+<div class="note"><b>읽기 전에</b>기본 화면은 최근 24시간 안에 처음 게재된 기사만 보여 줌. 직전 72시간 기사는 위 버튼을 눌러야 보임(주황색 "72h"). 주황색 "원문 일자 확인 필요"는 게재일을 원문에서 확인하지 못했거나 2차 매체 보도임. 일부 매체는 접속이 막혀 제목·RSS 요약만 확인했고 해당 기사는 본문에 그 사실을 적음. 공개 검색 기준 요약이며 IB 시사점은 참고용이므로 인용 전 원문 확인이 필요함.</div>
 
 <section id="air">
   <h3>항공기금융 <small class="cnt"></small></h3>
-  <article class="chk">
+  <article class="chk x72">
     <a class="t" href="https://www.yesdaily.com/xinwen_34922.html">BOC Aviation, 보잉 777-300ER 2대 제3자 매각 발표(2차 매체 보도)</a>
     <p>BOC Aviation(02588.HK)이 777-300ER 2대를 시장평가액 합계 약 2.51억 달러(약 19.58억 홍콩달러)에 제3자에 매각한다고 공고함. 계약은 올해 12월과 내년 상반기 중 마무리 예정이며 회사는 포트폴리오 리스크 축소에 도움이 된다고 설명함. 실제 매각가는 공개되지 않음. 홍콩거래소 공시 원문 대조 필요.</p>
     <p class="ib">IB 시사점: 대형 리스사의 와이드바디 포트폴리오 정리 사례. 와이드바디 잔존가치 점검 시 참고.</p>
@@ -61,63 +72,63 @@ a{color:var(--accent)}
 
 <section id="ship">
   <h3>선박금융 <small class="cnt"></small></h3>
-  <article class="chk">
-    <a class="t" href="https://www.infomarine.net/en/insight/54-container-news/83667-kfw-ipex-bank-finances-10-new-boxships-for-mpc-container-ships.html">KfW IPEX-Bank 등, MPC Container Ships 신조 10척에 약 3.75억 달러 신디케이트 금융</a>
-    <p>KfW IPEX-Bank가 MLA로 1억 달러를 맡고 Société Générale이 북러너·에이전트로 참여함. 3,700·4,500TEU급 10척(총 투자비 약 5.35억 달러)이 대상이며 2028년 1월~2029년 5월 인도, 전량 Hapag-Lloyd에 장기 용선됨. 건조는 중국 조선소, 엔진·주요 부품은 유럽 제조사 공급. 페이지에 게재일이 없어 확인 필요.</p>
-    <p class="ib">IB 시사점: 장기 용선과 유럽산 기자재가 ECA·유럽계 은행 참여 근거가 되는 구조. 중국 조선소 신조 금융 조건 참고.</p>
-    <div class="m"><span class="badge">원문 일자 확인 필요</span>Infomarine · 원문 일자 미표기 (독일·중국)</div>
+  <article class="">
+    <a class="t" href="https://splash247.com/grimaldis-car-carrier-spending-spree-hits-1-2bn/">Grimaldi, 중국 자동차운반선 5척 6억 달러 추가 확정…일주일 새 누적 12억 달러 초과</a>
+    <p>이탈리아 Grimaldi가 중국 China Merchants Jinling(웨이하이) 조선소에서 9,800ceu급 PCTC 5척 계약을 확정해 6억 달러를 추가 투입했다고 함. 일주일 남짓 사이 이 부문 투자는 누적 12억 달러를 넘음. 인도 시기와 자금조달(대주) 내용은 확인하지 못함.</p>
+    <p class="ib">IB 시사점: 선대 확장 속도가 빨라 신조 금융(ECA·상업은행·리스) 수요로 이어질 수 있는 사례. 조달 구조는 미공개.</p>
+    <div class="m"><span class="badge">24h</span>Splash247 · 2026.12.14(UTC, RSS 확인; 본문은 접속 차단으로 요약문만 확인) · 이탈리아·중국</div>
   </article>
   <article class="">
-    <a class="t" href="https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/">OOCL, 컨테이너선 27척 약 42억 달러 선대 확장…Seaspan 장기 용선과 중국 직접 발주 병행</a>
-    <p>OOIL과 COSCO 계열사 공시에 따르면 총 24만600TEU, 27척을 직접 발주와 장기 용선으로 확보하며 인도는 2028~2030년. 최대 계약은 Seaspan과의 7,800TEU 11척 15년 용선(약 20억 달러, 척당 일 약 3.3만 달러)이고 조선소는 미공개. 직접 발주분에는 후둥중화조선 12척(약 16.9억 달러, 선가의 최대 60% 외부 차입 계획)이 포함됨.</p>
-    <p class="ib">IB 시사점: 15년 용선 현금흐름을 담보로 한 리스사 조달과 약 10억 달러 규모 신조 금융 수요를 함께 점검. 대주는 공개되지 않음.</p>
-    <div class="m"><span class="badge">3일</span>Splash247 · 2026.12.11(UTC 04:32 갱신본) · 홍콩·중국</div>
+    <a class="t" href="https://splash247.com/aet-locks-in-employment-for-vlcc-newbuilds/">AET(MISC), LNG 이중연료 VLCC 신조 2척 장기 용선 확보</a>
+    <p>MISC 유조선 자회사 AET가 LNG 이중연료 VLCC 신조 2척에 대해 유럽 석유·가스 기업과 각각 8년, 5년 확정 용선을 체결했다고 Bursa Malaysia 공시로 밝힘. 각 계약에는 최대 4년 연장 옵션이 붙음. 용선료와 선박 금융 조건은 확인하지 못함.</p>
+    <p class="ib">IB 시사점: 장기 확정 용선은 신조 선박금융의 기초 현금흐름 근거. 상대방이 비공개인 점은 신용 판단 시 확인 필요.</p>
+    <div class="m"><span class="badge">24h</span>Splash247 · 2026.12.14(UTC, RSS 확인) · 말레이시아</div>
   </article>
   <article class="">
-    <a class="t" href="https://splash247.com/taiwans-cmt-doubles-down-on-newcastlemaxes/">대만 CMT, 칭다오베이하이조선에 뉴캐슬맥스 4척 최대 3.26억 달러 발주</a>
-    <p>대만 건화물선사 CMT가 칭다오베이하이조선에 21만dwt 뉴캐슬맥스 4척을 척당 7,850만~8,150만 달러, 합계 3.14억~3.26억 달러에 발주한다고 공시함. 스크러버를 장착한 5세대 설계이며 인도 시기와 용선 계약은 공개되지 않음. 이로써 베이하이 조선소의 CMT 뉴캐슬맥스 주문은 8척이 됨.</p>
-    <p class="ib">IB 시사점: 용선 계약이 확인되지 않은 신조로, 금융 조달 시 담보 가치와 선가 대비 차입 비율이 쟁점. 중국 조선소 신조 금융 수요 참고.</p>
-    <div class="m"><span class="badge">3일</span>Splash247 · 2026.12.11 · 대만·중국</div>
+    <a class="t" href="https://splash247.com/bangladeshs-meghna-lines-up-another-trio-of-bulk-carriers/">IFC, 방글라데시 Meghna 중고 벌크선 3척에 최대 8천만 달러 장기 대출 제안</a>
+    <p>International Finance Corporation(IFC)이 Meghna Group 계열 Sonargaon Seeds Crushing Mills의 중고 벌크선 3척 매입에 최대 8천만 달러 장기 대출을 제안했다고 함. Meghna는 올해 중고선 매입이 2억 달러에 근접함. 금리·만기는 확인하지 못함.</p>
+    <p class="ib">IB 시사점: 개발금융기관이 신흥국 선주의 중고선 매입을 지원하는 구조. 상업은행이 빠진 영역을 채우는 사례로 참고.</p>
+    <div class="m"><span class="badge">24h</span>Splash247 · 2026.12.14(UTC, RSS 확인) · 방글라데시</div>
   </article>
 </section>
 
 <section id="ccf">
   <h3>CCF <small class="cnt"></small></h3>
-  <article class="chk">
+  <article class="chk x72">
     <a class="t" href="https://gmteight.com/flash/detail/1615229">HPS(블랙록), 95억 달러 목표 플래그십 직접대출 펀드 모집 개시(익명 관계자 인용)</a>
     <p>HPS Investment Partners가 뉴욕에서 투자자들을 만나 목표 95억 달러 규모 신규 플래그십 직접대출 펀드 모집을 시작했다는 보도. 익명 관계자 발언 기반 속보이며 원 출처는 Zhitong Finance, 페이지 표기 일자는 2026.12.14. 원 보도 대조 필요.</p>
     <p class="ib">IB 시사점: 대형 사모대출 신규 빈티지 출범은 펀드 레벨 신용한도(서브라인·NAV) 수요의 선행 지표. 확정 정보가 아님.</p>
     <div class="m"><span class="badge">원문 일자 확인 필요</span>GMT Eight(2차 매체) · 2026.12.14 표기 (미국)</div>
   </article>
-  <article class="">
+  <article class="x72">
     <a class="t" href="https://circularwire.com/articles/cip-nearly-doubles-green-credit-fund-to-2-5-billion">CIP, CI Green Credit Fund II 25억 유로 조달(목표 20억 유로 초과)</a>
     <p>코펜하겐인프라스트럭처파트너스의 그린 크레딧 펀드 II가 국부펀드·보험사·연기금 등에서 25억 유로(약 27억 달러)를 모음. 7.5억 유로가 이미 약정됐고 최종 클로징은 2027년 상반기 예정.</p>
     <p class="ib">IB 시사점: 에너지전환 대출형 사모대출 펀드의 대형화. 다통화·그린 펀드 레벨 금융 수요 참고.</p>
-    <div class="m"><span class="badge">3일</span>Circular Wire · 2026.12.12 (덴마크·유럽)</div>
+    <div class="m"><span class="badge">72h</span>Circular Wire · 2026.12.12 (덴마크·유럽)</div>
   </article>
-  <article class="">
+  <article class="x72">
     <a class="t" href="https://www.pops4.com/markets/articles/pgim-2026-12-12t21-3">PGIM, 미들마켓 직접대출 펀드 42억 달러 최종 클로징(2차 매체 보도)</a>
     <p>PGIM이 중견기업 대상 직접대출 펀드를 42억 달러로 최종 마감했다는 보도. 펀드명·투자자 구성·레버리지 조건은 공개되지 않았고, 해당 매체는 AI 작성 집계 페이지로 원 보도(RankiaPro) 대조 필요.</p>
     <p class="ib">IB 시사점: 운용사 계열 사모대출 플랫폼으로의 자금 집중. 펀드 레벨 금융 수요처 후보.</p>
-    <div class="m"><span class="badge">3일</span>Markets Edge(원 출처 RankiaPro) · 2026.12.12 (미국)</div>
-  </article>
-  <article class="">
-    <a class="t" href="https://alternativecreditinvestor.com/2026/12/11/goldentree-am-closes-699m-clo-under-glm-strategy/">GoldenTree, 6.99억 달러 CLO(GLM US CLO 32) 클로징</a>
-    <p>GoldenTree Asset Management가 GLM III 전략의 6.99억 달러 CLO를 마감함. 클로징 시점 포트폴리오는 약 6.95억 달러의 선순위 담보대출 중심이며 재투자 기간 5년, 비콜 기간 2년. AAA 선순위 4.48억 달러는 S+1.21%로 발행됐고 Wells Fargo가 구조 주선, BofA·Morgan Stanley가 공동 주선함.</p>
-    <p class="ib">IB 시사점: 사모대출 펀드 자체 건은 아니나 대출 자산 유동화 시장 분위기를 보여 줌. CCF·NAV 수요와 직접 연결되는 정보는 아님.</p>
-    <div class="m"><span class="badge">3일</span>Alternative Credit Investor · 2026.12.11 (미국)</div>
+    <div class="m"><span class="badge">72h</span>Markets Edge(원 출처 RankiaPro) · 2026.12.12 (미국)</div>
   </article>
 </section>
 
 <section id="acq">
   <h3>인수금융 <small class="cnt"></small></h3>
   <article class="">
+    <a class="t" href="https://splash247.com/hapag-lloyd-sweetens-4-2bn-zim-deal-with-german-state-backing/">Hapag-Lloyd, ZIM 42억 달러 인수안에 독일 정부 지원 추가해 이스라엘 승인 추진</a>
+    <p>Hapag-Lloyd와 이스라엘 PE FIMI Opportunity Funds가 ZIM 인수(약 42억 달러) 승인을 얻기 위해 수정안을 제출했다고 함. 수정안에는 독일 정부의 참여, 더 큰 선대와 자본, 이스라엘 쪽에 대한 국가 통제 강화가 담김. 인수자금 조달 구조는 확인하지 못함.</p>
+    <p class="ib">IB 시사점: 대형 해운 M&A에서 규제·국가 승인이 일정과 자금조달 조건을 좌우한다는 점을 보여주는 사례.</p>
+    <div class="m"><span class="badge">24h</span>Splash247 · 2026.12.14(UTC; TradeWinds도 동일 사안 보도) · 독일·이스라엘</div>
+  </article>
+  <article class="x72">
     <a class="t" href="https://monroecap.com/press_release/monroe-capital-supports-arcapita-investment-management-us-inc-s-acquisition-mc-sign-company/">Monroe Capital, Arcapita의 MC Sign Company 인수 선순위 금융 단독 주선</a>
     <p>Monroe Capital이 단독 주선기관·관리 대리인으로 Arcapita Investment Management US의 MC Sign Company(오하이오 소재 간판·조명 시설서비스) 인수용 선순위 신용 대출을 제공함. 금액은 공개되지 않음(회사 보도자료).</p>
     <p class="ib">IB 시사점: 미국 미들마켓 LBO에서 사모대출 운용사 단독 주선 구조. 금액 미공개라 규모 비교는 어려움.</p>
-    <div class="m"><span class="badge">3일</span>Monroe Capital 보도자료 · 2026.12.13 (시카고, 미국)</div>
+    <div class="m"><span class="badge">72h</span>Monroe Capital 보도자료 · 2026.12.13 (시카고, 미국)</div>
   </article>
-  <article class="chk">
+  <article class="chk x72">
     <a class="t" href="https://www.newsfreezone.co.kr/news/articleView.html?idxno=723799">KB증권·우리은행, TPG 롯데렌탈 인수금융 1.336조원 공동 주선(뉴스프리존 보도)</a>
     <p>TPG의 SPC가 지난 10월 KB증권·우리은행과 총 1조3,360억원 한도, 만기 5년 인수금융 대출약정을 맺은 사실이 대량보유상황보고서로 확인됐다는 보도. 금리는 고정 최저 5.85% 또는 변동 CD+2.00%p로 기재됐고, 롯데렌탈 지분 93.57%가 1순위 담보로 제공됨. 상장폐지는 2027년 2월 예정. 대출 약정 자체는 10월 체결분이며 이번은 후속 보도임.</p>
     <p class="ib">IB 시사점: 국내 대형 LBO에서 은행·증권사 공동 주선과 담보 구조 사례. 공시 수치는 원문·DART 대조 필요.</p>
@@ -127,100 +138,113 @@ a{color:var(--accent)}
 
 <section id="cf">
   <h3>참고: CF(기업대출) <small class="cnt"></small></h3>
-  <article class="">
-    <a class="t" href="https://www.sec.gov/Archives/edgar/data/1531152/000110465926136456/tm2631702d1_8k.htm">BJ's Wholesale Club, 10억 달러 무담보 리볼빙 신용한도 체결(8-K)</a>
-    <p>12월 11일 체결, 만기 2031년 12월 11일(1년 연장 옵션 2회), 최대 5억 달러 증액 가능. 에이전트는 Bank of America이며 금리는 Term SOFR 또는 Base Rate에 신용등급 연동 가산. 체결 시 5억 달러를 인출해 2022년 ABL 계약과 4억 달러 First Lien Term Loan을 상환·종료함.</p>
-    <p class="ib">IB 시사점: 담보부(ABL·TL)에서 무담보 RCF로 전환한 투자등급형 차환 사례. 등급 연동 마진 구조 참고.</p>
-    <div class="m"><span class="badge">3일</span>SEC 8-K · 2026.12.11 (미국)</div>
-  </article>
-  <article class="">
-    <a class="t" href="https://www.sec.gov/Archives/edgar/data/0000796505/000117184326008013/f8k_121126.htm">Clearfield, Bank of America와 4천만 달러 담보 리볼빙 신용한도 체결(8-K)</a>
-    <p>12월 11일 Bank of America와 4천만 달러 담보 리볼빙 한도를 체결했고 만기는 2031년 12월 11일, 최대 2천만 달러 증액(어코디언) 조항이 있음. 기존 Old National 4천만 달러 한도(만기 2026년 11월 21일, 인출 없음)를 대체하며 금리는 SOFR에 1.20~1.70% 가산.</p>
-    <p class="ib">IB 시사점: 중견기업 RCF 갱신 사례로 대주 교체와 가산금리 수준 참고. 규모는 작음.</p>
-    <div class="m"><span class="badge">3일</span>SEC 8-K · 사건일 2026.12.11 · 미국</div>
-  </article>
-  <article class="chk">
-    <a class="t" href="https://renewablesnow.com/news/enel-intesa-sanpaolo-sign-eur-1bn-climate-resilience-loan-1306659/">Enel·Intesa Sanpaolo, 10억 유로 기후회복력 대출 체결(Renewables Now 헤드라인)</a>
-    <p>Renewables Now가 12월 11일 자로 Enel과 Intesa Sanpaolo가 10억 유로 규모 기후회복력 대출을 체결했다고 보도함. 본문을 확인하지 못해 만기·구조·참여 은행은 알 수 없음.</p>
-    <p class="ib">IB 시사점: 대형 유틸리티의 은행 양자 대출 사례. 조건은 원문 확인 필요.</p>
-    <div class="m"><span class="badge">원문 세부 확인 필요</span>Renewables Now · 2026.12.11(헤더 확인) · 이탈리아</div>
-  </article>
 </section>
 
 <section id="infra">
   <h3>글로벌 인프라금융 <small class="cnt"></small></h3>
   <article class="">
+    <a class="t" href="https://www.mercomindia.com/amea-power-secures-326-million-750mw-battery-storage-projects">AMEA Power, 이집트 독립형 BESS 2곳 3.26억 달러 금융 확보(EBRD 주선)</a>
+    <p>AMEA Power가 이집트 Nefertiti(500MW/1,000MWh, 투자비 2.96억 달러)와 Horus(250MW/500MWh, 1.5억 달러) 2곳에 3.26억 달러를 확보했다고 함. EBRD가 MLA로 주선했고 ILX Funds와 CIB가 참여했으며 Clean Technology Fund가 양허성 자금을 지원함. 상업 운전은 2027년 5월 예정.</p>
+    <p class="ib">IB 시사점: 개발금융기관 주도 신흥국 BESS 금융의 사례. 양허성 자금 혼합 구조는 상업은행 참여 여건 판단에 참고.</p>
+    <div class="m"><span class="badge">24h</span>Mercom India · 2026.12.14 · 이집트·UAE</div>
+  </article>
+  <article class="">
+    <a class="t" href="https://www.pv-tech.org/solaer-secures-up-to-us215-million-for-european-renewables-portfolio/">Solaer, 유럽 재생에너지 포트폴리오에 최대 2.15억 달러 확보</a>
+    <p>제목 기준으로 Solaer가 유럽 재생에너지 포트폴리오용으로 최대 2.15억 달러를 확보했다고 PV Tech가 보도함. 대주단과 구조는 본문 접속이 막혀 확인하지 못함.</p>
+    <p class="ib">IB 시사점: 유럽 재생에너지 포트폴리오 금융 동향 참고. 세부 조건은 원문 확인 필요.</p>
+    <div class="m"><span class="badge">24h</span>PV Tech · 2026.12.14(UTC, RSS 확인, 본문 미확인) · 유럽</div>
+  </article>
+  <article class="">
+    <a class="t" href="https://www.pv-tech.org/european-energy-secures-us195-million-for-323mw-danish-solar-plus-storage-portfolio/">European Energy, 덴마크 323MW 태양광+저장 포트폴리오 1.95억 달러 확보</a>
+    <p>제목 기준으로 European Energy가 덴마크 323MW 태양광+저장 포트폴리오에 1.95억 달러를 확보했다고 PV Tech가 보도함. 대주단과 만기는 본문 접속이 막혀 확인하지 못함.</p>
+    <p class="ib">IB 시사점: 유럽 하이브리드(태양광+저장) 프로젝트 금융 사례. 세부 조건은 원문 확인 필요.</p>
+    <div class="m"><span class="badge">24h</span>PV Tech · 2026.12.14(UTC, RSS 확인, 본문 미확인) · 덴마크</div>
+  </article>
+  <article class="">
+    <a class="t" href="https://www.datacenterdynamics.com/en/news/soluna-and-applied-digital-close-jv-for-project-dorothy-3-data-center-in-texas/">Soluna·Applied Digital, 텍사스 Project Dorothy 3 데이터센터 JV 클로징</a>
+    <p>Soluna와 Applied Digital이 텍사스 Project Dorothy 3 데이터센터 합작사 설립을 마무리했다고 DCD가 보도함. ChronoScale이 해당 용량에 10년 임대 계약을 체결함. 투자 규모와 금융 조건은 확인하지 못함.</p>
+    <p class="ib">IB 시사점: 10년 임차 계약이 확보된 데이터센터는 프로젝트 금융의 전형적 기초 구조. 금액 등 조건은 미확인.</p>
+    <div class="m"><span class="badge">24h</span>DCD · 2026.12.14(UTC, RSS 확인) · 미국</div>
+  </article>
+  <article class="x72">
     <a class="t" href="https://fortune.com/2026/12/12/nscale-data-center-stall-nvidia-financing-ai-boom-outlook/">Nscale, 웨스트버지니아 AI 데이터센터 공사 일시 중단…Nvidia 신용보증 의존 구조 부각</a>
     <p>Nscale이 1차 1.38GW 규모 Monarch 캠퍼스 공사를 프로젝트 금융 마무리를 위해 일시 중단하고 2027년 1분기 금융 종결을 예상한다고 함. Nvidia의 네오클라우드 채무 신용지원 보증은 최대 95억 달러로 공시됐고, 보증 축소 시 소형 네오클라우드의 조달 부담이 커질 수 있다는 분석.</p>
     <p class="ib">IB 시사점: 데이터센터 PF에서 스폰서·공급사 신용보강 의존도와 금융 종결 전 착공 리스크 점검. 확정 전망이 아닌 기사 내 분석임.</p>
-    <div class="m"><span class="badge">3일</span>Fortune · 2026.12.12 (미국·영국)</div>
+    <div class="m"><span class="badge">72h</span>Fortune · 2026.12.12 (미국·영국)</div>
   </article>
-  <article class="">
-    <a class="t" href="https://www.pv-tech.org/australia-solar-roundup-nsw-awards-1-8gw-pv-bess-tender/">Frontier Energy, 서호주 Waroona 태양광+BESS 1단계 금융 종결(호주 라운드업 기사 중)</a>
-    <p>132MW 태양광과 81.5MW(6.9시간) BESS를 짓는 1단계에 대해 최대 2.8억 호주달러 프로젝트 금융 한도를 확보함. 건설·기간 대출 2.5억, 은행 지급보증 1,300만, 부채상환적립금 한도 1,700만 호주달러로 구성. 2028년 준공 예정이며 대주 명단은 기사에 없음.</p>
-    <p class="ib">IB 시사점: 장시간(약 7시간) BESS 결합 태양광의 소규모 신디케이션 사례. 호주 상업형 저장 PF 조건 참고.</p>
-    <div class="m"><span class="badge">3일</span>PV Tech · 2026.12.11 (호주)</div>
-  </article>
-  <article class="">
-    <a class="t" href="https://www.prnewswire.com/news-releases/linea-energy-closes-350-million-corporate-credit-facility-to-support-growth-of-its-renewables-platform-302964951.html">Linea Energy, 6개 은행 3.5억 달러 기업 신용한도 클로징</a>
-    <p>EnCap 후원의 재생에너지 개발·발전사 Linea가 기존 1.45억 달러 한도를 증액·대체하는 3.5억 달러 한도를 마감함. 신용장 3.25억 달러, 현금 0.25억 달러로 구성되며 Truist, ICBC Standard Bank, Nomura가 조정 주선, Santander·BHI·Texas Capital이 공동 주선함. 7GW 개발 파이프라인(11개 주) 지원용.</p>
-    <p class="ib">IB 시사점: 프로젝트 금융이 아닌 개발사 기업 단위 신용장 한도. 연방 세액공제 환경에서 개발사의 신용장 수요 참고.</p>
-    <div class="m"><span class="badge">3일</span>PR Newswire(회사 보도자료) · 2026.12.11 (미국)</div>
-  </article>
-  <article class="">
+  <article class="x72">
     <a class="t" href="https://splash247.com/madagascar-advances-277m-funding-for-toamasina-port-expansion/">마다가스카르, 일본 JICA 추가 금융(약 2.77억 달러) 비준…토아마시나항 확장</a>
     <p>마다가스카르 의회가 일본과 체결한 446.5억 엔(약 2.77억 달러) 규모 추가 금융 협정의 비준 법안을 통과시킴. 신규 C4 컨테이너 선석에서 수평 변위와 지반 침하가 확인돼 보수 공사가 필요하고, 비용 상승과 환율 변동도 추가 금융 사유로 꼽힘. JICA는 확장 시설이 2030년 1월 가동될 것으로 보며 추가 공사 입찰은 2027년 9월까지 예정.</p>
     <p class="ib">IB 시사점: 양자 개발금융 차관이 시공 하자와 환율 영향으로 증액되는 구조. 신흥국 항만 PF에서 비용초과 대비 한도 설계 시 참고.</p>
-    <div class="m"><span class="badge">3일</span>Splash247 · 2026.12.13 17:10 UTC(KST 12.14 02:10) · 마다가스카르·일본</div>
-  </article>
-  <article class="chk">
-    <a class="t" href="https://renewablesnow.com/news/infinity-power-reaches-commercial-close-on-1-gw-of-s-african-solar-1306629/">Infinity Power, 남아공 태양광 1GW commercial close 도달(Renewables Now 헤드라인)</a>
-    <p>Renewables Now가 12월 11일 자로 Infinity Power의 남아프리카 1GW 태양광 사업이 commercial close에 도달했다고 보도함. 본문이 로딩되지 않아 금액·대주단·구조는 확인하지 못함.</p>
-    <p class="ib">IB 시사점: 대형 태양광 금융 종결 소식으로 대주단과 조달 구조는 원문 확인 후 활용.</p>
-    <div class="m"><span class="badge">원문 세부 확인 필요</span>Renewables Now · 2026.12.11(헤더 확인) · 남아공</div>
+    <div class="m"><span class="badge">72h</span>Splash247 · 2026.12.13 17:10 UTC(KST 12.14 02:10) · 마다가스카르·일본</div>
   </article>
 </section>
 
 <section id="re">
   <h3>글로벌 부동산금융 <small class="cnt"></small></h3>
   <article class="">
-    <a class="t" href="https://www.credaily.com/briefs/small-deal-cre-prices-slip-as-big-assets-level-off-trepp-says/">미국 상업용 부동산 가격, 3분기 소형 거래 중심 하락(Trepp)</a>
-    <p>Trepp 3분기 가격지수에서 동일가중 종합지수가 0.57% 하락해 2011년 이후 최대 분기 낙폭을 보임. 대형 오피스는 1.07% 올랐으나 소형 오피스는 1.22% 하락, 산업용은 동일가중 기준 2016년 이후 첫 분기 하락. 연준의 금리 인상과 국채 금리 상승이 매수 측 부담으로 지목됨.</p>
-    <p class="ib">IB 시사점: 가격 조정이 대출 담보가치(LTV)에 미치는 영향이 자산군·규모별로 갈리는 점을 해외 부동산 대출 점검 시 참고.</p>
-    <div class="m"><span class="badge">3일</span>CRE Daily(Trepp 인용) · 2026.12.11 (미국)</div>
+    <a class="t" href="https://commercialobserver.com/2026/12/saks-fifth-avenue-gardens-mall-palm-beach-gardens-bank-of-america/">Saks 소유사, 팜비치가든스 백화점 7,200만 달러 리파이낸싱(Bank of America)</a>
+    <p>Saks Fifth Avenue 모회사 Exemplar Luxury Group이 Gardens Mall 내 11만680sf 점포를 담보로 Bank of America에서 7,200만 달러를 조달함. BofA가 대주 겸 에이전트이며 파산(Chapter 11) 졸업 6개월 만의 거래임. 몰은 Simon과 Forbes Company가 각 50% 보유.</p>
+    <p class="ib">IB 시사점: 파산 졸업 직후 리테일러에 대형 은행이 담보대출을 제공한 사례로, 임차인 신용 회복 판단 시 참고.</p>
+    <div class="m"><span class="badge">24h</span>Commercial Observer · 2026.12.14 · 미국</div>
   </article>
   <article class="">
-    <a class="t" href="https://www.bisnow.com/news/new-york/capital-markets/landau-50-story-brooklyn-heights-tower-432m-financing">Landau, 브루클린하이츠 50층 타워 4.32억 달러 금융 확보</a>
-    <p>Northwind Group이 One Montague Place(50층 주거 타워)에 3.9억 달러 건설대출을 제공하고, InterVest Capital Partners가 메자닌·우선주로 총 4,200만 달러를 투입함. 총 자본 규모는 5.7억 달러이며 지분 파트너는 Third Millennium, Midtown Equities. 공사는 올여름 시작됨.</p>
-    <p class="ib">IB 시사점: 사모대출 펀드(Northwind)가 건설대출·메자닌으로 은행 공백을 메우는 구조의 사례. 미국 주거 개발 금융 조건 참고.</p>
-    <div class="m"><span class="badge">3일</span>Bisnow · 2026.12.11(미국 동부 기준) (미국)</div>
+    <a class="t" href="https://commercialobserver.com/2026/12/bhi-coral-gables-office-tower-refi/">BHI, 코럴게이블스 오피스 타워 7,200만 달러 리파이낸싱</a>
+    <p>Allen Morris Company가 마이애미 인근 코럴게이블스의 16층 Alhambra Towers(17.4만sf, 2002년 준공·2023년 리노베이션) 리파이낸싱으로 BHI에서 7,200만 달러를 조달함.</p>
+    <p class="ib">IB 시사점: 오피스 자산도 우량 스폰서·입지에는 리파이낸싱이 이뤄지는 사례. 오피스 대출 시장 선별화 참고.</p>
+    <div class="m"><span class="badge">24h</span>Commercial Observer · 2026.12.14 · 미국</div>
   </article>
   <article class="">
-    <a class="t" href="https://commercialobserver.com/2026/12/donald-trump-jr-1789-capital-terra-frisbie-belvedere-park/">Terra·1789 Capital, 웨스트팜비치 405세대 임대주택 Bank OZK 건설대출 9,400만 달러</a>
-    <p>Bank OZK가 Belvedere Park(405세대, 1111 North Congress Avenue) 건설대출 9,400만 달러를 제공함. Terra와 Frisbie Group이 작년 약 2,100만 달러에 부지를 매입했고 착공은 내년 예정. 1789 Capital은 1789 Real Estate Fund I를 통해 참여한 첫 부동산 투자.</p>
-    <p class="ib">IB 시사점: 건설대출을 지역 상업은행(Bank OZK)이 이끄는 전형적 선순위 구조. 선분양·임대 일정에 민감한 개발 금융 참고.</p>
-    <div class="m"><span class="badge">3일</span>Commercial Observer · 2026.12.11(UTC 17:45) (미국)</div>
+    <a class="t" href="https://commercialobserver.com/2026/12/ubs-liberty-luxe-green-north-end-avenue-milstein/">UBS, 배터리파크시티 고급 임대주택 2개 동 소유권 인수(대출 부실 처리)</a>
+    <p>UBS 자산운용이 배터리파크시티의 Liberty Luxe(280세대)와 Liberty Green(191세대)을 총 약 4.18억 달러 가치로 넘겨받음. 개발사 Milstein Properties가 2011년 UBS의 3.57억 달러 선순위 대출을 리파이낸싱하지 못해 소유권을 이전한 것이며 만기는 올해로 예정돼 있었음.</p>
+    <p class="ib">IB 시사점: 만기 도래 대출의 차환 실패가 담보 인수로 이어진 사례. 미국 주거용 자산 리파이낸싱 리스크 참고.</p>
+    <div class="m"><span class="badge">24h</span>Commercial Observer · 2026.12.14 · 미국</div>
   </article>
   <article class="">
+    <a class="t" href="https://www.bisnow.com/news/new-york/retail/cmbs-total-wipeout-destiny-usa-pyramid-management-namdar">Destiny USA CMBS, 선순위 포함 채권자 원금 100% 손실</a>
+    <p>뉴욕주 시러큐스 Destiny USA 몰 담보 4.3억 달러 CMBS 대출이 Namdar Realty Group에 헐값 매각되면서 채권자가 전액 손실을 입었다고 Bloomberg를 인용해 보도됨. 한때 AAA였던 2.15억 달러 선순위 트랜치도 원금 손실이며 채권자 분배는 5천만 달러 미만으로 연체이자 6천만 달러에도 못 미침. 단일자산 증권화 구조임.</p>
+    <p class="ib">IB 시사점: AAA 등급도 단일자산 구조에서는 전액 손실이 가능했다는 점에서 CMBS·리테일 담보 투자 리스크 참고.</p>
+    <div class="m"><span class="badge">24h</span>Bisnow(Bloomberg 인용) · 2026.12.14 · 미국</div>
+  </article>
+  <article class="x72">
     <a class="t" href="https://wrenews.com/trepp-unresolved-cmbs-hard-maturities-2026-december">Trepp, CMBS 만기 미상환 비중 증가…상환 결과는 대체로 안정</a>
     <p>Trepp의 12월 7일 분석은 2025년 말 기준 연장 옵션이 없고 올해 1~9월 만기가 도래한 대출 921건, 244억 달러를 추적함. 만기에 해결되지 않은 비중이 2025년 같은 기간보다 늘었으나 상환(payoff) 결과는 대체로 비슷한 수준이었다고 함.</p>
     <p class="ib">IB 시사점: 만기 도래 CMBS 중 미해결분 증가는 차환 시장의 선별화 신호. 해외 CRE 대출 점검 시 참고. WRE News의 2차 정리이므로 수치는 Trepp 원문 대조 필요.</p>
-    <div class="m"><span class="badge">3일</span>WRE News(Trepp 인용) · 2026.12.12 · 미국</div>
+    <div class="m"><span class="badge">72h</span>WRE News(Trepp 인용) · 2026.12.12 · 미국</div>
   </article>
 </section>
 
-<footer>생성: 2026.12.14 KST · 월요일 특별판(직전 3일). 출처: 웹검색과 매체 직접 열람(각 기사 링크 참조). 일자 미확인분은 별도 표기, 일부는 2차 매체(원 출처 대조 필요). 기사 본문은 옮기지 않고 요약만 수록함. NYT·CNBC·Reuters 등 접속이 막힌 매체와 FT·Bloomberg 등 유료 매체는 보이는 범위만 반영함.</footer>
+<footer>생성: 2026.12.15 06:30 KST · 평일 24h+72h 방식. 출처: 매체 RSS·목록 직접 열람과 웹검색(각 기사 링크 참조). 기사 본문은 옮기지 않고 요약만 수록함. Splash247·PV Tech·DCD 등은 본문 접속이 막혀 RSS 요약만 확인했고, NYT·CNBC·Reuters 등 봇 차단 매체와 FT·Bloomberg·TradeWinds 등 유료 매체는 보이는 범위만 반영함.</footer>
 </div>
 
 <script>
 (function(){
-  var secs=document.querySelectorAll('section');
-  for(var i=0;i<secs.length;i++){
-    var n=secs[i].querySelectorAll('article').length;
-    var c=secs[i].querySelector('.cnt');
-    if(c){c.textContent=n+'건';}
-    if(n===0){var d=document.createElement('div');d.className='empty';d.textContent='직전 3일 내 확인된 기사 없음';secs[i].appendChild(d);}
+  var body=document.body,b24=document.getElementById('b24'),b72=document.getElementById('b72');
+  function count(){
+    var secs=document.querySelectorAll('section'),t24=0,t72=0;
+    for(var i=0;i<secs.length;i++){
+      var arts=secs[i].querySelectorAll('article'),n24=0,n72=0;
+      for(var j=0;j<arts.length;j++){ if(arts[j].classList.contains('x72')){n72++;}else{n24++;} }
+      t24+=n24;t72+=n72;
+      var c=secs[i].querySelector('.cnt');
+      var show=body.classList.contains('only24')?n24:n24+n72;
+      if(c){c.textContent=show+'건';}
+      var e=secs[i].querySelector('.empty');
+      if(e){e.parentNode.removeChild(e);}
+      if(show===0){var d=document.createElement('div');d.className='empty';d.textContent='최근 24시간 내 확인된 기사 없음';secs[i].appendChild(d);}
+    }
+    b24.textContent='24시간만 ('+t24+')';
+    b72.textContent='+ 직전 72시간 ('+(t24+t72)+')';
   }
+  function set(only24){
+    if(only24){body.classList.add('only24');}else{body.classList.remove('only24');}
+    b24.setAttribute('aria-pressed',only24?'true':'false');
+    b72.setAttribute('aria-pressed',only24?'false':'true');
+    count();
+  }
+  b24.addEventListener('click',function(){set(true);});
+  b72.addEventListener('click',function(){set(false);});
+  set(true);
 })();
 </script>
 </body>
